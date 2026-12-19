@@ -1,6 +1,6 @@
 ---
 name: sigmaos-goneovim-maintenance
-description: Maintain SigmaOS-goneovim (system): SigmaOS integration for Goneovim: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-goneovim (system): SigmaOS integration for Goneovim: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-goneovim Maintenance & Parity Skill
