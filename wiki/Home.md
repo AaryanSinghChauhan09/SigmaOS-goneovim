@@ -1,40 +1,20 @@
-# SigmaOS-goneovim Component Wiki
+# SigmaOS-goneovim
+
+SigmaOS integration for Goneovim: package management, config deployment, and CLI helpers.
 
 ## Overview
-SigmaOS-goneovim provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-goneovim Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-goneovim Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-goneovim Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-goneovim APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-goneovim extensions**: Use composition patterns for extensions
+`SigmaOS-goneovim` is a SigmaOS component repository. It follows the fleet-wide
+engineering principles: single responsibility, fail-fast errors, secure
+defaults, and SigmaOS identity only.
 
-## Architecture
-SigmaOS-goneovim follows a SigmaOS-goneovim pattern:
-- **SigmaOS-goneovim Core**: Provides SigmaOS-goneovim support, SigmaOS-goneovim management, and SigmaOS-goneovim tracking
-- **Management**: Supports SigmaOS-goneovim management, SigmaOS-goneovim configuration, and SigmaOS-goneovim lifecycle
-- **Tracking**: Supports SigmaOS-goneovim status, SigmaOS-goneovim tracking, and SigmaOS-goneovim lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-goneovim configurations or unsupported SigmaOS-goneovim types
+## Component Contract
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-goneovim by given configuration
-- Register a SigmaOS-goneovim by given name
-- Get SigmaOS-goneovim status and SigmaOS-goneovim availability
-- Track SigmaOS-goneovim management and SigmaOS-goneovim tracking
-- Error types for SigmaOS-goneovim failure scenarios or unsupported SigmaOS-goneovim types
+See `COMPONENT.toml` for the machine-readable contract (`provides`,
+`depends_on`, maturity). See `AGENTS.md` for agent/contributor rules.
+See `STATUS.md` for current state and next steps.
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-goneovim configuration
-2. **Act**: Execute the code under test (SigmaOS-goneovim init, SigmaOS-goneovim management)
-3. **Assert**: Verify the expected SigmaOS-goneovim results
+## See Also
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-goneovim initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-goneovim failure scenarios
-- Unit tests provided for SigmaOS-goneovim management and configuration
-- Integration tests for full SigmaOS-goneovim system with actual SigmaOS-goneovim integration
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
+- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet tooling and registry source
