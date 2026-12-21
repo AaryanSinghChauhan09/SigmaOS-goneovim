@@ -3,7 +3,7 @@ name = "sigmaos-goneovim"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-goneovim"
+description = "SigmaOS integration for Goneovim: package management, config deployment, and CLI helpers."
 [[bin]]
 name = "sigmaos-goneovim"
 path = "src/main.rs"
