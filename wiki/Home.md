@@ -1,10 +1,10 @@
 # SigmaOS-goneovim
 
-SigmaOS integration for Goneovim: package management, config deployment, and CLI helpers.
+Integration for Goneovim: package management, config deployment, and CLI helpers.
 
 ## Overview
 
-`SigmaOS-goneovim` — SigmaOS integration for Goneovim: package management, config deployment, and CLI helpers. It follows the fleet-wide
+`SigmaOS-goneovim` — Integration for Goneovim: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 

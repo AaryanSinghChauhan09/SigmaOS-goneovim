@@ -1,6 +1,6 @@
 # SigmaOS-goneovim Component Wiki
 
-SigmaOS integration for Goneovim: package management, config deployment, and CLI helpers.
+Integration for Goneovim: package management, config deployment, and CLI helpers.
 
 ## Overview
 

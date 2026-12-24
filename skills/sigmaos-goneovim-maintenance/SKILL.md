@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-goneovim` code, tests, manifests, or 
 |-------|-------|
 | **Name** | `SigmaOS-goneovim` |
 | **Kebab** | `goneovim` |
-| **Description** | SigmaOS integration for Goneovim: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for Goneovim: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |
